@@ -1,0 +1,3 @@
+Welcome to the Data-pribadi wiki!
+Hello World !!!
+Hari ini saya ingin membuat kode Enkripsi Homomorphic untuk melindungi privasi pengguna namun belum bisa dijalankan
